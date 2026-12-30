@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>أمواج الخليج | مندي ومظبي ومضغوط</title>
+<meta name="description" content="منيو مطاعم ومطابخ أمواج الخليج في حي المطار، المدينة المنورة. اختر طلبك وأرسله.">
+<meta property="og:url" content="https://waleeddrik2180-max.github.io/amwaj/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_SA">
+<meta property="og:title" content="أمواج الخليج | نسخة عرض للموقع">
+<meta property="og:description" content="المنيو بالصور والأسعار، وسلة تجهز الطلب للواتساب.">
+<meta property="og:image" content="https://waleeddrik2180-max.github.io/amwaj/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="img/logo.jpg">
+<link rel="preload" href="fonts/Lalezar-Regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <a href="#top" class="logo"><img src="img/logo.jpg" width="420" height="272" alt="أمواج الخليج"></a>
+  <nav><a href="#menu">المنيو</a><a href="#visit">موقعنا</a></nav>
+  <a class="call" data-tel>اتصل بنا</a>
+</header>
+
+<main>
+<section class="hero" id="top">
+  <div class="say">
+    <h1>غداكم علينا</h1>
+    <p>مندي ومظبي ومضغوط، من نص الدجاجة إلى تيس العزايم.</p>
+    <a class="btn" href="#menu">اختر طلبك</a>
+  </div>
+  <div class="spread" aria-hidden="true">
+    <img class="d2" src="img/madghut.webp" alt="" width="1100" height="940">
+    <img class="d3" src="img/madbi.webp" alt="" width="1100" height="800">
+    <img class="d1" src="img/mandi.webp" alt="" width="1100" height="790">
+  </div>
+</section>
+<div class="sadu"></div>
+
+<section class="menu" id="menu">
+  <div class="tabs" id="tabs"></div>
+  <div id="list"></div>
+  <p class="cal">يحتاج البالغون إلى 2000 سعرة حرارية يوميًا.</p>
+</section>
+
+<div class="sadu flip"></div>
+<section class="visit" id="visit">
+  <h2>حي المطار، المدينة المنورة</h2>
+  <p>شارع عبد الله بن وديعة. جلسات داخلية وسفري.</p>
+  <p>كل يوم من 8 الصباح إلى 2 الليل.</p>
+  <div class="go">
+    <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=24.5381002,39.6910421">افتح الاتجاهات</a>
+    <a class="btn line" data-tel>اتصل <bdi id="tel"></bdi></a>
+  </div>
+  <small>نسخة عرض من تصميم «وقّف» لأصحاب المطعم، وليست الموقع الرسمي. المنيو والصور من صفحة المطعم على خرائط Google.</small>
+</section>
+</main>
+
+<button class="tray" id="tray" type="button" hidden><span id="count"></span><b id="sum"></b><span>شوف طلبك</span></button>
+<dialog id="cart" aria-labelledby="ct">
+  <div class="ch"><h2 id="ct">طلبك</h2><button type="button" id="close" aria-label="أغلق">✕</button></div>
+  <ul id="lines"></ul>
+  <p class="total"><span>المجموع</span><b id="total"></b></p>
+  <a class="btn" id="send" target="_blank" rel="noopener">أرسل الطلب على الواتساب</a>
+</dialog>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
